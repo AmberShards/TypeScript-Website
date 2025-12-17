@@ -1450,7 +1450,7 @@ class Employee {
 const p: Person = new Employee();
 ```
 
-This sounds straightforward, but there are a few cases that seem stranger than others.
+This sounds straightforward, but there are a few cases that are stranger than others. One is empty classes. 
 
 Empty classes have no members.
 In a structural type system, a type with no members is generally a supertype of anything else.
@@ -1468,3 +1468,4 @@ fn(window);
 fn({});
 fn(fn);
 ```
+
